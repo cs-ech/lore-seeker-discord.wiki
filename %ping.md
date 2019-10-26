@@ -1,0 +1,1 @@
+Using this command causes the bot to reply with “pong”. This can be used to check if the bot is still working.
