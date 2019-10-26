@@ -4,7 +4,7 @@ This is the documentation for the Lore Seeker Discord bot. If your question isn'
 
 The following bot commands are available:
 
-* [`%booster`](%booster) (or `%boosters`, `%pack`, `%packs`, or `%sealed`)
+* [`%booster`](%25booster) (or `%boosters`, `%pack`, `%packs`, or `%sealed`)
 * `%check` (owner only)
 * `%cmjt`
 * `%cmomir`
