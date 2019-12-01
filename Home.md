@@ -8,7 +8,7 @@ There are 3 ways to use the bot to search Lore Seeker for cards:
 * Just send the search query as a direct message to Lore Seeker.
 * In the #magic channel in the Gefolge server or in any channel in the ECH/EXH and Custom Standard servers, you can use queries inside longer messages by typing a card name or search query in double square brackets, e.g. `[[channel]]` (any capitalization is okay) or `[[f:cs t:Bard]]`. This can be used multiple times in the same message.
 
-If the result of a search is exactly one card, the bot will show an embed with the card name, mana cost, text, etc. The card name will be a link to the card on the Lore Seeker website. If multiple cards are found, the bot will just reply with a link to the results page.
+If the result of a search is exactly one card, the bot will show an embed with the card name, mana cost, text, etc. The card name will be a link to the card on the Lore Seeker website. If multiple cards are found, the bot will just reply with the number of results and a link to the results page.
 
 # Commands
 
