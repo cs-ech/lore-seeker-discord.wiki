@@ -22,7 +22,7 @@ The following bot commands are available:
 * [`%cmomir`](%25cmomir)
 * [`%fmjt`](%25fmjt)
 * [`%fmomir`](%25fmomir)
-* [`%help`](%25help)
+* [`%help`](%25help) (or `%commands`)
 * [`%mjt`](%25mjt)
 * [`%momir`](%25momir)
 * [`%ping`](%25ping)
