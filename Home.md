@@ -12,7 +12,7 @@ If the result of a search is exactly one card, the bot will show an embed with t
 
 # Commands
 
-In direct messages, the #magic channel in the Gefolge server, and the Custom Standard server, commands can be used by starting a message with the command name, including the `%` prefix. In all other channels, you have to mention Lore Seeker first, e.g. `@Lore Seeker#3749 %ping`.
+In direct messages, the #magic channel in the Gefolge server, and any channel in the ECH/EXH and Custom Standard servers, commands can be used by starting a message with the command name, including the `%` prefix. In all other channels, you have to mention Lore Seeker first, e.g. `@Lore Seeker#3749 %ping`.
 
 The following bot commands are available:
 
